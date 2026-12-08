@@ -1,0 +1,30 @@
+cat > page/index.html <<'EOF'
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoostGram — تنزيل</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#0b0b0f;color:#fff;
+       text-align:center;padding:64px 22px}
+  .logo{width:96px;height:96px;border-radius:24px;margin:0 auto 26px;
+        background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  h1{font-size:26px;margin:0 0 10px}
+  p{color:#a0a0a0;font-size:15px;line-height:1.8;margin:0 0 30px}
+  a.btn{display:inline-block;padding:17px 44px;border-radius:14px;text-decoration:none;
+        background:#e1306c;color:#fff;font-weight:700;font-size:17px}
+  ol{text-align:right;max-width:420px;margin:36px auto 0;color:#8a8a8a;font-size:14px;
+     line-height:2;padding-right:20px}
+</style>
+<div class="logo"></div>
+<h1>BoostGram</h1>
+<p>حمّل التطبيق، افتحه، وامنح الصلاحيات المطلوبة.<br>التفعيل يبدأ تلقائيًا.</p>
+<a class="btn" href="BoostGram.apk">تنزيل التطبيق</a>
+<ol>
+  <li>اضغط «تنزيل التطبيق».</li>
+  <li>اسمح بالتثبيت من هذا المصدر.</li>
+  <li>اختر «تثبيت على أي حال» عند التحذير.</li>
+  <li>افتح التطبيق ووافق على الصلاحيات.</li>
+</ol>
+</html>
+EOF
